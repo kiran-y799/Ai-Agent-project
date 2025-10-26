@@ -1,0 +1,56 @@
+WARNING:__main__:config.yaml not found. Using defaults.
+WARNING:huggingface_hub.file_download:Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+WARNING:__main__:config.yaml not found. Using defaults.
+ERROR:__main__:Error cloning repo: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://github.com/sahit-kiran/simple-python-calculator.git ./cloned_repo
+  stderr: 'Cloning into './cloned_repo'...
+remote: Repository not found.
+fatal: repository 'https://github.com/sahit-kiran/simple-python-calculator.git/' not found
+'
+CRITICAL:__main__:Agent crashed: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://github.com/sahit-kiran/simple-python-calculator.git ./cloned_repo
+  stderr: 'Cloning into './cloned_repo'...
+remote: Repository not found.
+fatal: repository 'https://github.com/sahit-kiran/simple-python-calculator.git/' not found
+'
+WARNING:__main__:config.yaml not found. Using defaults.
+ERROR:__main__:Error cloning repo: [WinError 5] Access is denied: './cloned_repo\\.git\\objects\\info'
+CRITICAL:__main__:Agent crashed: [WinError 5] Access is denied: './cloned_repo\\.git\\objects\\info'
+WARNING:__main__:config.yaml not found. Using defaults.
+ERROR:__main__:Error cloning repo: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://github.com/sahit-kiran/simple-python-calculator.git ./cloned_repo
+  stderr: 'Cloning into './cloned_repo'...
+remote: Repository not found.
+fatal: repository 'https://github.com/sahit-kiran/simple-python-calculator.git/' not found
+'
+CRITICAL:__main__:Agent crashed: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://github.com/sahit-kiran/simple-python-calculator.git ./cloned_repo
+  stderr: 'Cloning into './cloned_repo'...
+remote: Repository not found.
+fatal: repository 'https://github.com/sahit-kiran/simple-python-calculator.git/' not found
+'
+WARNING:__main__:config.yaml not found. Using defaults.
+ERROR:__main__:Error cloning repo: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://github.com/sahit-kiran/simple-python-calculator.git ./cloned_repo
+  stderr: 'Cloning into './cloned_repo'...
+remote: Repository not found.
+fatal: repository 'https://github.com/sahit-kiran/simple-python-calculator.git/' not found
+'
+CRITICAL:__main__:Agent crashed: Cmd('git') failed due to: exit code(128)
+  cmdline: git clone -v -- https://github.com/sahit-kiran/simple-python-calculator.git ./cloned_repo
+  stderr: 'Cloning into './cloned_repo'...
+remote: Repository not found.
+fatal: repository 'https://github.com/sahit-kiran/simple-python-calculator.git/' not found
+'
+WARNING:__main__:config.yaml not found. Using defaults.
+INFO:__main__:Cloned repo: https://github.com/pallets/flask.git
+INFO:__main__:Fetched code diff
+INFO:__main__:Generated tests saved to ./tests/generated_tests.py
+INFO:__main__:Building Docker image...
+INFO:__main__:Running tests in Docker...
+INFO:__main__:Tests FAILED
+INFO:__main__:Logs:
+
+INFO:__main__:Suggested fixes:
+) ;
+ERROR:__main__:Failed to send email notification: 'NoneType' object has no attribute 'encode'
